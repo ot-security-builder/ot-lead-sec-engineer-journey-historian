@@ -52,3 +52,4 @@ A daily log of one software engineer's move from Lead Software Engineer into OT/
 - [2026-11-28](logs/2026-11-28.md) (day off)
 - [2026-11-29](logs/2026-11-29.md) (rest day; automated weekly tally only)
 - [2026-11-30](logs/2026-11-30.md) (rest day; automated job sweep only)
+- [2026-12-01](logs/2026-12-01.md) (day off)
